@@ -207,8 +207,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
       "lastSolvedAt": "2026-12-18T18:55:01.082Z"
+    },
+    "Q0.43": {
+      "questionId": "Q0.43",
+      "title": "Student Pass or Fail Status",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
+      "lastSolvedAt": "2026-12-18T18:55:06.775Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T18:55:01.082Z"
+  "lastSynced": "2026-12-18T18:55:06.775Z"
 }
