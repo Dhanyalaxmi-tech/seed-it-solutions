@@ -220,8 +220,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2026-12-18T18:55:06.775Z"
+    },
+    "Q0.28": {
+      "questionId": "Q0.28",
+      "title": "Maximum of Three Numbers using Ternary",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
+      "lastSolvedAt": "2026-12-18T18:56:07.728Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T18:55:06.775Z"
+  "lastSynced": "2026-12-18T18:56:07.728Z"
 }
