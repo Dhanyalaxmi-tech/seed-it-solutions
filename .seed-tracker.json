@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-18T03:54:16.471Z"
+    },
+    "Q0.18": {
+      "questionId": "Q0.18",
+      "title": "Format Float with Variable Precision",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.18-format-float-with-variable-precision",
+      "lastSolvedAt": "2026-12-18T03:54:37.591Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T03:54:25.244Z"
+  "lastSynced": "2026-12-18T03:54:37.591Z"
 }
