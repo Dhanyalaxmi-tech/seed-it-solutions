@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-18T03:53:52.808Z"
+    },
+    "Q0.21": {
+      "questionId": "Q0.21",
+      "title": "Format Two Numbers with Width Padding",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
+      "lastSolvedAt": "2026-12-18T03:54:00.788Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T03:53:52.808Z"
+  "lastSynced": "2026-12-18T03:54:00.788Z"
 }
