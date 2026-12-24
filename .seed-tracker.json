@@ -324,8 +324,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
       "lastSolvedAt": "2026-12-23T16:41:43.847Z"
+    },
+    "Q0.268": {
+      "questionId": "Q0.268",
+      "title": "Swap First and Last Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
+      "lastSolvedAt": "2026-12-24T18:25:00.246Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T16:41:43.847Z"
+  "lastSynced": "2026-12-24T18:25:00.246Z"
 }
